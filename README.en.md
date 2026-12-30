@@ -4,7 +4,7 @@
 
 **🌍 [Version française](README.md)**
 
-Personal project by **Cédric K. I. Simpore** — cybersecurity apprentice. The whole process is documented phase by phase, with supporting evidence.
+Personal project by **Cédric K. I. Simpore** cybersecurity apprentice. The whole process is documented phase by phase, with supporting evidence.
 
 ---
 
@@ -47,7 +47,7 @@ graph TD
 | Active Directory | Windows Server 2025, GPOs, Windows LAPS, advanced auditing |
 | Linux server | Debian 13, Nginx (TLS), key-only SSH, fail2ban, ufw |
 | Monitoring | Zabbix 7.0 LTS (+ Telegram alerts) |
-| SIEM | Wazuh 5.0 — FIM, SCA/CIS, Vulnerability Detection, MITRE ATT&CK |
+| SIEM | Wazuh 5.0 FIM, SCA/CIS, Vulnerability Detection, MITRE ATT&CK |
 | Offensive | Kali Linux, nmap, netexec (nxc), impacket |
 | Backup / DR | Windows Server Backup, tar + cron, AD Recycle Bin, 3-2-1 rule |
 | Automation | PowerShell (AD accounts from CSV), Ansible (idempotent hardening) |
@@ -73,7 +73,7 @@ graph TD
 ## 📊 Key results
 
 - **DC-01 vulnerabilities**: 2 critical / 59 high → **0 / 0** after patching (Wazuh traced "Vulnerability remediated" events).
-- **Authentication auditing**: logon, credential validation and account management subcategories enabled **via GPO** — persistent across reboots.
+- **Authentication auditing**: logon, credential validation and account management subcategories enabled **via GPO** persistent across reboots.
 - **Honeytoken detection**: decoy account `admin.backup` — any activity on it means a certain intrusion, **zero false positives**, mapped to **MITRE ATT&CK T1558 (Credential Access)**.
 - **CIS compliance**: measured baseline (25% on DC-01) used as a **hardening roadmap**.
 - **WinRM hardening**: port 5985 restricted to the administration network.
