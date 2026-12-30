@@ -1,4 +1,4 @@
-# Phase 1 — VMware Workstation, la base
+# Phase 1 VMware Workstation, la base
 
 ## Objectif
 
