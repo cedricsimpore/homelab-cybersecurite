@@ -47,7 +47,7 @@ graph TD
 | Active Directory | Windows Server 2025, GPO, Windows LAPS, audit avancé |
 | Serveur Linux | Debian 13, Nginx (TLS), SSH par clé, fail2ban, ufw |
 | Supervision | Zabbix 7.0 LTS (+ alertes Telegram) |
-| SIEM | Wazuh 5.0 — FIM, SCA/CIS, Vulnerability Detection, MITRE ATT&CK |
+| SIEM | Wazuh 5.0 FIM, SCA/CIS, Vulnerability Detection, MITRE ATT&CK |
 | Offensive | Kali Linux, nmap, netexec (nxc), impacket |
 | Sauvegarde / PRA | Windows Server Backup, tar + cron, Corbeille AD, règle 3-2-1 |
 | Automatisation | PowerShell (comptes AD depuis CSV), Ansible (durcissement idempotent) |
