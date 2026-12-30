@@ -4,7 +4,7 @@
 
 **🌍 [English version](README.en.md)**
 
-Projet personnel réalisé par **Cédric K. I. Simpore** — alternant cybersécurité. Toute la démarche est documentée phase par phase, avec preuves à l'appui.
+Projet personnel réalisé par **Cédric K. I. Simpore** alternant cybersécurité. Toute la démarche est documentée phase par phase, avec preuves à l'appui.
 
 ---
 
@@ -73,8 +73,8 @@ graph TD
 ## 📊 Résultats clés
 
 - **Vulnérabilités DC-01** : 2 critiques / 59 élevées → **0 / 0** après application des correctifs (événements « Vulnerability remediated » tracés par Wazuh).
-- **Audit d'authentification** : sous-catégories (ouverture de session, validation d'identifiants, gestion des comptes) activées **via GPO** — persistant au redémarrage.
-- **Détection honeytoken** : compte piège `admin.backup` — toute activité dessus = intrusion certaine, **zéro faux positif**, classé **MITRE ATT&CK T1558 (Credential Access)**.
+- **Audit d'authentification** : sous-catégories (ouverture de session, validation d'identifiants, gestion des comptes) activées **via GPO** persistant au redémarrage.
+- **Détection honeytoken** : compte piège `admin.backup` toute activité dessus = intrusion certaine, **zéro faux positif**, classé **MITRE ATT&CK T1558 (Credential Access)**.
 - **Conformité CIS** : baseline mesurée (25 % DC-01) servant de **feuille de route de durcissement**.
 - **Durcissement WinRM** : port 5985 restreint au réseau d'administration.
 - **Automatisation** : création de comptes AD (PowerShell/CSV) et durcissement Linux (Ansible **idempotent**), tous deux **détectés par le SIEM** (événements 4720, FIM, sudo).
